@@ -1,0 +1,23 @@
+Richard's ASV - version UE12
+Mark's ASV - version 1.1-06
+Mark's ASV fixed:
+# fsck -F ufs -o b=32 /dev/rdsk/c3d0s1
+Alternate super block location: 32
+** /dev/rdsk/c3d0s1
+** Last Mounted on
+** Phase 1 - Check Blocks and Sizes
+** Phase 2 - Check Pathnames
+** Phase 3 - Check Connectivity
+** Phase 4 - Check Reference Counts
+** Phase 5 - Check Cyl groups
+SUMMARY INFORMATION BAD
+SALVAGE? Y
+
+6007 files, 54356 used, 22839 free (535 frags, 2788 blocks, 0.7% fragmentation)
+
+***** FILE SYSTEM WAS MODIFIED *****
+#
+
+NetBSD 6.4.1 with X11 server from NetbSD 1.6. Set to TT High mode by default.
+
+MINIX on ST - https://subsole.org/minix_on_the_atari_st
