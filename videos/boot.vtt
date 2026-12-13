@@ -1,0 +1,226 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.000
+Boot: Atari TT030 TOS 3.06, Atari System V boot loader
+
+2
+00:00:14.870 --> 00:00:17.870
+X11R4 login (xdm)
+
+3
+00:00:21.621 --> 00:00:24.621
+WISh2 Desktop
+
+4
+00:00:50.805 --> 00:00:53.805
+WISh2, Atari's icon desktop for System V
+
+5
+00:01:00.580 --> 00:01:03.580
+X Control Panel
+
+6
+00:01:05.878 --> 00:01:08.878
+X Control Panel: screen saver, bell, mouse, keyboard
+
+7
+00:01:14.142 --> 00:01:17.142
+System Administration Tools
+
+8
+00:01:21.724 --> 00:01:24.224
+File System Administration
+
+9
+00:01:47.599 --> 00:01:50.099
+Global Variables Editor
+
+10
+00:02:08.194 --> 00:02:10.694
+Product Installation
+
+11
+00:02:24.803 --> 00:02:27.303
+Kernel Configuration
+
+12
+00:02:41.170 --> 00:02:43.670
+Set Boot: TOS or Atari System V
+
+13
+00:02:56.117 --> 00:02:58.617
+User Manager
+
+14
+00:03:12.517 --> 00:03:15.017
+Group Manager
+
+15
+00:03:28.288 --> 00:03:30.788
+Time and Date
+
+16
+00:03:44.415 --> 00:03:46.915
+Console Configuration (1991 version)
+
+17
+00:04:00.973 --> 00:04:03.473
+Make New Disk: SCSI disk partitioner
+
+18
+00:04:04.316 --> 00:04:07.316
+Clock, Calculator, Manual Pages, Backup
+
+19
+00:04:20.770 --> 00:04:23.270
+xclock and Calculator: 355/113 = 3.1415929
+
+20
+00:04:38.622 --> 00:04:41.122
+xman: the manual page browser
+
+21
+00:04:56.262 --> 00:04:58.762
+Backup: cpio or tar, to floppy or file
+
+22
+00:05:07.708 --> 00:05:09.708
+Restore
+
+23
+00:05:13.635 --> 00:05:16.635
+Web browsers: Archaic and NCSA Mosaic 2.7
+
+24
+00:05:49.465 --> 00:05:52.965
+Archaic browser + WRP: the modern web on ASV
+
+25
+00:05:59.614 --> 00:06:03.114
+NCSA Mosaic 2.7: the first web page, live from info.cern.ch
+
+26
+00:06:10.135 --> 00:06:13.135
+Mosaic 2.7 with PNG/JPEG: textfiles.com
+
+27
+00:06:13.247 --> 00:06:16.247
+Text editors: NEdit, Xcoral, Xedit, WXD, joe, pico, MicroEMACS
+
+28
+00:06:35.035 --> 00:06:37.535
+NEdit
+
+29
+00:06:40.554 --> 00:06:43.054
+Xcoral, a programmer's editor
+
+30
+00:06:49.887 --> 00:06:52.387
+Xedit (X11R4)
+
+31
+00:07:06.403 --> 00:07:08.903
+WXD, an Emacs-like X editor
+
+32
+00:07:12.131 --> 00:07:14.631
+Joe's Own Editor 2.8
+
+33
+00:07:20.923 --> 00:07:23.923
+UW PICO 4.0 and MicroEMACS 3.12
+
+34
+00:07:25.480 --> 00:07:28.480
+Tools: bash, top, deco, pilot, Tgif, X11-Basic, GEM ports, XFaceMaker 2
+
+35
+00:07:51.576 --> 00:07:54.576
+bash 2.05b and gcc 3.3.6 on a 68030
+
+36
+00:08:04.754 --> 00:08:07.754
+top, Deco and Pilot file managers
+
+37
+00:08:14.716 --> 00:08:17.216
+Tgif 2.16 drawing program
+
+38
+00:08:40.425 --> 00:08:43.425
+X11-Basic 1.00 and its editor
+
+39
+00:08:47.801 --> 00:08:50.301
+Addr: sample from Atari's GEM porting kit
+
+40
+00:08:58.871 --> 00:09:01.371
+XFaceMaker 2: Motif GUI builder
+
+41
+00:09:02.738 --> 00:09:05.738
+Toys: Puzzle, Plaid, Maze, Muncher, Ico, Xeyes, Landmine
+
+42
+00:09:21.374 --> 00:09:25.374
+X11R4 toys: Puzzle, Plaid, Maze, Muncher, Ico, Xeyes
+
+43
+00:09:42.483 --> 00:09:45.483
+Landmine: a GEM game, ported to X with Atari's kit
+
+44
+00:09:51.770 --> 00:09:54.770
+OSF/Motif 1.1 demos
+
+45
+00:10:08.607 --> 00:10:10.607
+Hello Motif
+
+46
+00:10:19.291 --> 00:10:22.791
+The Periodic Table of Motif Widgets (OSF, 1990)
+
+47
+00:10:30.469 --> 00:10:32.969
+MOTIFburger order-entry box
+
+48
+00:10:41.040 --> 00:10:43.040
+Motif Shell
+
+49
+00:10:45.621 --> 00:10:48.121
+Dogs: custom Motif widgets
+
+50
+00:10:52.345 --> 00:10:54.345
+widgetView: Motif resource editor
+
+51
+00:11:02.112 --> 00:11:04.612
+Motif samplers: xmdialogs and xmeditor
+
+52
+00:11:12.846 --> 00:11:15.346
+xmfonts and xmlist
+
+53
+00:11:26.135 --> 00:11:28.135
+xmmenushel and xmoption
+
+54
+00:11:36.622 --> 00:11:39.622
+xmprotocol and xmter: a shaped, spinning globe
+
+55
+00:11:41.470 --> 00:11:44.470
+Shutdown
+
+56
+00:12:39.401 --> 00:12:43.401
+Atari System V on LEMU: github.com/tenox7/lemu
+
